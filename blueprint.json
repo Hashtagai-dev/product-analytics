@@ -1,0 +1,26 @@
+{
+  "name": "product-analytics",
+  "version": "1.0.0",
+  "kind": "project",
+  "entry": "README.md",
+  "description": "Product analytics and feature flags like PostHog or Unleash: event capture SDKs, identified users and person merging, trends, funnels, retention, paths, cohorts, dashboards, feature flags with deterministic percentage rollouts and targeting, A/B experiments and session data. Spec-driven, with skeleton and questionnaire",
+  "image": "assets/icon.png",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "Angular or Next.js",
+    "NestJS",
+    "ClickHouse",
+    "PostgreSQL",
+    "Kafka or Redpanda"
+  ],
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)",
+  "reference": "Patterns studied in PostHog/posthog, Unleash, GrowthBook, Plausible and the ClickHouse docs, and published guides on experiment statistics (no code copied)"
+}
